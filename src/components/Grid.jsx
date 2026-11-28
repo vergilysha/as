@@ -5,9 +5,8 @@ export default function Grid({ cards }) {
   const [openedItems, setOpenedItems] = useState([]);
   const finishedItems = ['5'];
   const handleCardClick = (id) => {
-    // openedItems.push(id);
-    // console.log('Відкриті картки:', openedItems);
     setOpenedItems((items) => [...items, id]);
+    console.log('Відкриті картки:', openedItems);
   };
 
   const items = cards.map((item) => (
