@@ -6,7 +6,8 @@ export default function Grid({ cards }) {
   const finishedItems = ['5'];
   const handleCardClick = (id) => {
     if (openedItems.includes(id)) {
-      return;}
+      return;
+    }
     setOpenedItems((items) => [...items, id]);
   };
 
