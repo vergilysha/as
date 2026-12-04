@@ -103,3 +103,16 @@ body {
   opacity: 0.45;
   cursor: default;
 }
+
+.stats {
+  margin: 0 0 16px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--muted);
+}
+
+.stats b {
+  color: var(--text);
+}
