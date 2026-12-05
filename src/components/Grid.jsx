@@ -25,8 +25,7 @@ export default function Grid({ cards, onCardOpen }) {
     />
   ));
 
-  return <ul className="cards">{items}</ul>;
-}
+
 
 return (
   <>
@@ -36,3 +35,4 @@ return (
   <ul className="cards">{items}</ul>
   </>
 );
+}
