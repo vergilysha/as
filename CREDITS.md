@@ -4,14 +4,14 @@
 
 | Файл | Що зображено | Звідки (посилання, «власний малюнок» або «згенеровано») | Ліцензія або як створено |
 |---|---|---|---|
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| card-1.png | Колонка | Flaticon | Flaticon |
+| card-2.png | Банківська картка | Flaticon | Flaticon |
+| card-3.png | Навушники | Flaticon | Flaticon |
+| card-4.png | Ноутбук | Flaticon | Flaticon |
+| card-5.png | Мікрофон | Flaticon | Flaticon |
+| card-6.png | Шахрай | Flaticon | Flaticon |
+| card-7.png | Телефон | Flaticon | Flaticon |
+| card-8.png | Документ з кодом | Flaticon | Flaticon |
 
 ## Що писати в останньому стовпчику
 
