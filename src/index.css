@@ -167,3 +167,17 @@ body {
     transition: none;
   }
 }
+.reset-button {
+  margin: 0 0 14px;
+  padding: 8px 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.reset-button:hover {
+  border-color: var(--text);
+}
