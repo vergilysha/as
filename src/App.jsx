@@ -5,7 +5,17 @@ import { cards } from './data/data';
 export default function App() {
   const [openedItems, setOpenedItems] = useState([]);
   const [movesCount, setMovesCount] = useState(0);
-  const finishedItems = ['5'];
+  const [finishedItems, setFinishedItems] = useState([]);
+
+
+const checkPair = (firstId, secondId) => {
+  const first = cards.find((item) => item.id === firstId);
+  const second = cards.find((item) => item.id === secondId);
+  if (first.url === second.url) {
+    setFinishedItems((items) => [...items, firstId, secondId]);
+    setOpenedItems([]);
+  }
+};
 
   const handleCardClick = (id) => {
     if (openedItems.includes(id)) {
@@ -18,6 +28,7 @@ export default function App() {
       case 1:
           setOpenedItems((items) => [...items, id]);
           setMovesCount((count) => count + 1);
+          checkPair(openedItems[0], id);
           break;
       default:
             setOpenedItems([]);
